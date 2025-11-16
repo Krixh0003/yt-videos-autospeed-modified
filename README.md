@@ -32,4 +32,4 @@ The extension injects a small content script into YouTube pages that:
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/yourusername/youtube-auto-speed
+   git clone https://github.com/yourusername/yt-videos-autospeed-modified
