@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>YouTube Auto Speed — Options</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 16px; max-width: 900px; }
+    input, button, select { padding: 6px; margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    tr:nth-child(even){ background: #f9f9f9; }
+  </style>
+</head>
+<body>
+  <h2>YouTube Auto Speed — Options</h2>
+
+  <label>Global default speed:
+    <input id="globalSpeed" type="number" step="0.05" min="0.25" max="5" />
+  </label>
+  <button id="saveGlobal">Save Global</button>
+
+  <hr/>
+
+  <h3>Add or update channel speed</h3>
+  <div>
+    <label>Channel ID or Channel URL:
+      <input id="channelInput" placeholder="e.g. UC_xxx... or https://www.youtube.com/channel/UC_xxx..." size="60" />
+    </label>
+  </div>
+  <div>
+    <label>Speed:
+      <input id="channelSpeed" type="number" step="0.05" min="0.25" max="5" />
+    </label>
+    <button id="addChannel">Add / Update</button>
+  </div>
+
+  <p><small>Tip: to find a channel's ID, open the channel or a video from it and use the console command shown in the guide below.</small></p>
+
+  <hr/>
+  <h3>Configured channels</h3>
+  <table>
+    <thead><tr><th>Channel ID / Key</th><th>Speed</th><th>Action</th></tr></thead>
+    <tbody id="list"></tbody>
+  </table>
+
+  <script src="options.js"></script>
+</body>
+</html>
+
