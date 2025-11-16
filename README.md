@@ -21,10 +21,10 @@ This is useful for students, developers, and anyone who watches a lot of content
 
 The extension injects a small content script into YouTube pages that:
 
-- Detects the channel ID or playlist source  
-- Matches it with your saved preferences  
-- Sets the `<video>` element’s `playbackRate` accordingly  
-- Keeps it updated even if YouTube reloads the player dynamically
+- Detects the channel ID or playlist source.  
+- Matches it with your saved preferences.  
+- Sets the `<video>` element’s `playbackRate` accordingly.  
+- Keeps it updated even if YouTube reloads the player dynamically.
 
 ---
 
